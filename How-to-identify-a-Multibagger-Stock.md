@@ -1,7 +1,4 @@
-<html>
-	<head>
-		
-	</head>
+
 	<body>
 		<p style="text-align: justify;">
 			<strong>What are the secrets to choosing a Multibagger Stock?</strong></p>
